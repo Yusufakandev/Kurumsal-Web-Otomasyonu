@@ -1,0 +1,195 @@
+/* Genel stil */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+background-image: url('/Senx/images/a.arkaplan.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.ana-sayfa-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Daha belirgin gölge */
+    
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+.urun-ekle-container {
+    margin-top: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="number"],
+button[type="submit"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+}
+
+button[type="submit"] {
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Butonlara hafif gölge */
+}
+
+button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* Mesaj animasyonları */
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fade-out {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+/* Başarı mesajı */
+.success-message {
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    animation: fade-in 0.5s ease forwards, fade-out 1.5s ease 2s forwards;
+}
+
+/* Hata mesajı */
+.error-message {
+    background-color: #dc3545;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    animation: fade-in 0.5s ease forwards, fade-out 1.5s ease 2s forwards;
+}
+ /* Tablo stil */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    table-layout: fixed; /* Tablo genişliğinin sabit kalmasını sağlar */
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    word-wrap: break-word; /* Uzun kelimelerin veya linklerin taşmasını engeller */
+    overflow: hidden; /* İçeriğin taşmasını önler */
+    text-overflow: ellipsis; /* Taşan içerikler için üç nokta görüntüsü ekler */
+    max-width: 150px; /* Hücre genişliğini maksimum belirli bir değere sabitler */
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.table-container {
+    margin-top: 20px;
+}
+
+.delete-link, .edit-link {
+    display: inline-block;
+    padding: 5px 10px;
+    text-decoration: none;
+    color: #ffffff;
+    border: 1px solid #000;
+    border-radius: 3px;
+    margin-right: 5px;
+    background-color: #002aff; /* Düzenleme ve silme linkleri için arka plan rengi */
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Linklere hafif gölge */
+}
+
+.delete-link:hover, .edit-link:hover {
+    background-color: #ff0000; /* Hover durumunda ton değiştir */
+}
+.anasayfa-buton {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+.anasayfa-buton a {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #ff0000; /* Arkaplan rengi kırmızı */
+    border: 2px solid #000000; /* Siyah çerçeve */
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.anasayfa-buton a:hover {
+    background-color: #cc0000; /* Hover durumunda ton değiştir */
+    color: #000000; /* Yazı rengini siyah yap */
+}
+@media screen and (max-width: 600px) {
+    .ana-sayfa-container {
+        margin: 20px auto; /* Mobil cihazlarda daha az boşluk */
+        padding: 10px; /* Padding'i azalt */
+    }
+
+    table {
+        font-size: 14px; /* Mobil cihazlarda daha küçük yazı boyutu */
+    }
+
+    th, td {
+        padding: 5px; /* Mobil cihazlarda daha az boşluk */
+        max-width: 100px; /* Mobil cihazlarda daha dar hücreler */
+    }
+
+    .anasayfa-buton {
+        top: 10px;
+        right: 10px;
+    }
+
+    .anasayfa-buton a {
+        padding: 8px 15px; /* Buton boyutlarını küçült */
+    }
+
+    /* Form elemanlarını mobil cihazlar için daha rahat bir düzene sokun */
+    input[type="text"], input[type="number"] {
+        font-size: 16px; /* Mobil cihazlarda daha okunaklı */
+    }
+
+    button[type="submit"] {
+        font-size: 16px; /* Mobil cihazlarda daha tıklanabilir */
+    }
+}

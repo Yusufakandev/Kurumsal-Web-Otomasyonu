@@ -1,0 +1,228 @@
+/* Genel stil */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    background-image: url('/Senx/images/a.arkaplan.jpg'); /* Kök dizininden başlayan yol */
+}
+
+.ana-sayfa-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Daha belirgin gölge */
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+.musteri-ekle-container {
+    margin-top: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="number"],
+button[type="submit"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+}
+
+button[type="submit"] {
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Butonlara hafif gölge */
+}
+
+button[type="submit"]:active {
+    transform: translateY(2px);
+}
+
+button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* Mesaj animasyonları */
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fade-out {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+/* Başarı mesajı */
+.success-message {
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    animation: fade-in 0.5s ease forwards, fade-out 1.5s ease 2s forwards;
+}
+
+/* Hata mesajı */
+.error-message {
+    background-color: #dc3545;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    animation: fade-in 0.5s ease forwards, fade-out 1.5s ease 2s forwards;
+}
+
+/* Tablo stilleri */
+.table-container {
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+.table-container h2 {
+    margin-top: 20px;
+}
+
+/* İşlem linkleri */
+.delete-link,
+.edit-link {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-right: 5px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 14px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); /* Linklere hafif gölge */
+}
+
+.delete-link {
+    background-color: #dc3545;
+}
+
+.edit-link {
+    background-color: #007bff;
+}
+.anasayfa-buton {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+.anasayfa-buton a {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #ff0000; /* Arkaplan rengi kırmızı */
+    border: 2px solid #000000; /* Siyah çerçeve */
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.anasayfa-buton a:hover {
+    background-color: #cc0000; /* Hover durumunda ton değiştir */
+    color: #000000; /* Yazı rengini siyah yap */
+}
+.search-container {
+    margin-bottom: 20px;
+}
+.search-container input[type=text] {
+    padding: 8px;
+    width: 200px;
+    font-size: 16px;
+}
+
+@media screen and (max-width: 600px) {
+    /* Genel Stil */
+    body {
+        background-size: cover; /* Arka plan resmini ekranı kaplayacak şekilde ayarla */
+        background-position: center; /* Arka plan resmini ortala */
+        font-size: 14px; /* Mobil cihazlarda daha küçük yazı boyutu */
+    }
+
+    .ana-sayfa-container {
+        margin: 20px auto; /* Mobil cihazlarda daha az boşluk */
+        padding: 10px; /* Padding'i azalt */
+        max-width: 90%; /* Mobil cihazlarda ekranın daha büyük bir kısmını kaplasın */
+    }
+
+    h2 {
+        font-size: 18px; /* Mobil cihazlarda başlık boyutunu küçült */
+    }
+
+    /* Form ve Input Stilleri */
+    input[type="text"],
+    input[type="number"] {
+        font-size: 16px; /* Mobil cihazlarda daha okunaklı */
+    }
+
+    button[type="submit"] {
+        font-size: 16px; /* Buton yazısını daha okunaklı yap */
+        padding: 10px; /* Buton boyutunu ayarla */
+    }
+
+    /* Tablo Stilleri */
+    table {
+        font-size: 12px; /* Mobil cihazlarda daha küçük yazı boyutu */
+    }
+
+    table th, table td {
+        padding: 5px; /* Mobil cihazlarda daha az boşluk */
+    }
+
+    /* İşlem Linkleri */
+    .delete-link, .edit-link {
+        font-size: 12px; /* Mobil cihazlarda daha küçük yazı boyutu */
+        padding: 3px 6px; /* Linklerin boyutunu küçült */
+    }
+
+    /* Anasayfa Butonu */
+    .anasayfa-buton {
+        top: 10px;
+        right: 10px;
+    }
+
+    .anasayfa-buton a {
+        padding: 8px 15px; /* Buton boyutlarını küçült */
+        font-size: 14px; /* Yazı boyutunu azalt */
+    }
+
+    /* Arama Kutusu */
+    .search-container input[type=text] {
+        width: 100%; /* Mobil cihazlarda tam genişlikte olsun */
+    }
+}
